@@ -2,6 +2,11 @@
 
 An enterprise apparel retail ELT project that integrates messy Shopify frontend data, legacy POS backend data, and inventory flows into a single analytics-ready model.
 
+[![CI](https://github.com/pujaghimire/omnichannel-retail-data-model/actions/workflows/ci.yml/badge.svg)](https://github.com/pujaghimire/omnichannel-retail-data-model/actions)
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org)
+
+**Tagline:** Enterprise apparel ELT — unify Shopify + POS sales, resolve customers, and track inventory (Python, dbt, BigQuery-ready).
+
 Short repo description (for GitHub landing page)
 
 An enterprise apparel ELT that simulates omnichannel sales and inventory flows to demonstrate customer identity resolution and inventory tracking. Key tech: Python, SQL, dbt, DuckDB (local), BigQuery (cloud-ready), Airflow (orchestration).
