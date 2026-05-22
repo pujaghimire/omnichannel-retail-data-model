@@ -1,0 +1,8 @@
+retail_profile:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: /Users/Puja/omnichannel-retail-data-model/dbt_project/duckdb.db
+      schema: main
+      threads: 1
